@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz regestration - sumeet</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="op.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <form class="glass-card" id="form">
+            <h2>Quiz Registration</h2>
+
+            <div class="input-group">
+                <input type="text" placeholder="Full Name" required>
+            </div>
+
+            <div class="input-group">
+                <input type="text" placeholder="City" required>
+            </div>
+
+            <div class="input-group">
+                <input type="text" pattern="[0-9]{6}" maxlength="6" placeholder="Pin Code" required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email Address" required>
+                <small id="emailError"></small>
+            </div>
+
+            <div class="gender">
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit">Submit</button>
+                <button type="reset" class="reset">Reset</button>
+            </div>
+        </form>
+
+</body>
+
+</html>
